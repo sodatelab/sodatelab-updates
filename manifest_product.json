@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "channel": "product",
+ "made": "2026-12-17",
+ "bases": {
+  "7f45f3d29394a4e7050ec63b862a721ec8300f99a63efafa5e098962741ba9f7": {
+   "base_version": "1.0.0",
+   "version": "1.0.1",
+   "patch": {
+    "file": "product_1.0.0_to_1.0.1.pck",
+    "url": "https://github.com/sodatelab/sodatelab-updates/releases/download/product-1.0.1/product_1.0.0_to_1.0.1.pck",
+    "size": 1346908,
+    "sha256": "cf39bca83f0232f95bba8a0ba5397aae732ce7c4cbe21fae2d4c3523066ee13e"
+   },
+   "dll": {
+    "url": "https://github.com/sodatelab/sodatelab-updates/releases/download/product-1.0.1/rlgame_4b4094126cd8.dll",
+    "size": 4917760,
+    "sha256": "4b4094126cd8afc8769111cc9ad69aa3d1cf0f7022ac32556a9d2a45ffbaf425"
+   }
+  }
+ }
+}
