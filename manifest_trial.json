@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "channel": "trial",
+ "made": "2026-12-17",
+ "bases": {
+  "bdfdada118ab80b7d301eb94a313702d0efa71388037d9f5ed1723fd4d437e63": {
+   "base_version": "0.3.2",
+   "version": "0.3.3",
+   "patch": {
+    "file": "trial_0.3.2_to_0.3.3.pck",
+    "url": "https://github.com/sodatelab/sodatelab-updates/releases/download/trial-0.3.3/trial_0.3.2_to_0.3.3.pck",
+    "size": 1302988,
+    "sha256": "d28ad90c5ac136dfd61c157e80ad37a0b95e91b277bb33b05d04a823f99e1151"
+   },
+   "dll": {
+    "url": "https://github.com/sodatelab/sodatelab-updates/releases/download/trial-0.3.3/rlgame_de07ef526e80.dll",
+    "size": 4836864,
+    "sha256": "de07ef526e80b7881bb28d67e79571479609ee95aecb5d1069e93790222b003c"
+   }
+  }
+ }
+}
